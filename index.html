@@ -1,16 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rewshiol's Projects</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rewshiol’s CS50 Projects</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #0d1117;
+      color: #e6edf3;
+      margin: 0;
+      padding: 40px;
+    }
+    h1 { color: #58a6ff; }
+    .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      width: 250px;
+      padding: 20px;
+      text-align: left;
+      transition: 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #58a6ff;
+    }
+    a {
+      color: #58a6ff;
+      text-decoration: none;
+    }
+  </style>
 </head>
-<body style="font-family: Arial; text-align:center; margin-top:50px;">
-    <h1>Welcome to Rewshiol's Projects 👋</h1>
-    <p>Hey! I'm a 13-year-old developer exploring CS50, Python, and more.</p>
-    <p>Check out my CS50 submissions:</p>
-    <ul style="list-style:none;">
-        <li><a href="https://github.com/me50/Rewshiol-AE" target="_blank">GitHub Repo (me50/Rewshiol-AE)</a></li>
-    </ul>
+<body>
+  <h1>🚀 Rewshiol’s CS50 Projects</h1>
+  <p>Here’s a showcase of all my submitted CS50 assignments:</p>
+
+  <div class="projects">
+    <div class="card">
+      <h3>Einstein.py</h3>
+      <p>Converts mass (m) to energy (E = mc²).</p>
+      <a href="https://github.com/me50/Rewshiol-AE/tree/cs50/problems/2022/python/einstein" target="_blank">View Project</a>
+    </div>
+
+    <div class="card">
+      <h3>Indoor.py</h3>
+      <p>Converts uppercase text to lowercase.</p>
+      <a href="https://github.com/me50/Rewshiol-AE/tree/cs50/problems/2022/python/indoor" target="_blank">View Project</a>
+    </div>
+
+    <div class="card">
+      <h3>Faces.py</h3>
+      <p>Replaces emoticons with emojis.</p>
+      <a href="https://github.com/me50/Rewshiol-AE/tree/cs50/problems/2022/python/faces" target="_blank">View Project</a>
+    </div>
+
+    <div class="card">
+      <h3>Playback.py</h3>
+      <p>Turns spaces into ellipses to mimic “playback speed.”</p>
+      <a href="https://github.com/me50/Rewshiol-AE/tree/cs50/problems/2022/python/playback" target="_blank">View Project</a>
+    </div>
+  </div>
 </body>
 </html>
